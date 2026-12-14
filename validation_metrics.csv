@@ -1,0 +1,10 @@
+metric,value
+validation_roc_auc,0.8827398284313726
+validation_log_loss,0.2786831903924084
+validation_brier_score,0.08450807728132913
+baseline_roc_auc,0.5
+baseline_log_loss,0.42270908780599104
+best_iteration,1016.0
+training_rows,40000.0
+test_rows,30000.0
+feature_count,182.0
